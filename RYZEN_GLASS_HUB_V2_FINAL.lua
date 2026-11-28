@@ -485,7 +485,7 @@ end)
 ----------------------------------------------------------------
 -- PAGE: WISHES (Home ke neeche) - 1 tap = 1 message, cooldown ke saath
 ----------------------------------------------------------------
-local PWish = newPage("Wishes", "💌")
+local PWish = newPage("SPAM 💀")
 
 -- ==========================================================
 -- >>>>>>>>>>  EDIT YAHA: EMOJI BUTTONS (jitne chahiye)  <<<<<<<<<<
@@ -495,10 +495,10 @@ local EMOJIS = {"😍", "😻", "😇", "💝", "🥰"}
 -- ==========================================================
 -- >>>>>>>>>>  EDIT YAHA: 4 DEFAULT MESSAGES  <<<<<<<<<<
 local DEFAULT_MESSAGES = {
-    "HAPPY BIRTHDAY MERE BHAI ARYAN😇",
-    "TU MERA SACHA BHAI H 😻",
-    "LOVE U MERE BHAI",
-    "SATH JANAM K MERE DOST 😍",
+    "TEXT 1",
+    "TEXT 2",
+    "TEXT 3",
+    "TEXT 4",
 }
 -- ==========================================================
 
