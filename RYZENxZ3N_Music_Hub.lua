@@ -1,4 +1,4 @@
--- RYZENxZ3N MUSIC HUB  (original script: N0T_Z0RO100)
+-- ★★★     RYZENXZ3N MUSIC V2     ★★★
 
 -- ★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★★
 -- ★★★     MY SCRIPT SLOTS (EMPTY)     ★★★
@@ -2681,7 +2681,7 @@ Settings:CreateButton({
 -- 📜 Credits
 Settings:CreateParagraph({
     Title = "Credits",
-    Content = "RYZENxZ3N\nOriginal script: N0T_Z0RO100"
+    Content = "RYZENxZ3N\nOriginal script: RYZEN"
 })
 
 
@@ -3254,5 +3254,5 @@ for _, slot in ipairs(MY_SCRIPTS) do
 end
 Scripts:CreateParagraph({
     Title = "Credits",
-    Content = "RYZENxZ3N\nOriginal script: N0T_Z0RO100"
+    Content = "RYZENxZ3N\nOriginal script: RYZEN"
 })
